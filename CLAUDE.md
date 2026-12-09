@@ -1,6 +1,6 @@
 # Interval Lab (published copy)
 
-PUBLIC repo itrevino559/interval-lab → https://itrevino559.github.io/interval-lab/ (GitHub Pages from main, root).
+PUBLIC repo tjtonestudio/interval-lab → https://tjtonestudio.github.io/interval-lab/ (GitHub Pages from main, root).
 Everything here is public. Credit is "Made by Ivan · © 2026" only — no last name, school, or contact info without asking.
 
 Interval Lab is a classroom spin-off of Tone Studio (~/Desktop/Claude/Tone Studio) for grades 6–12 music students.

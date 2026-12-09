@@ -10,6 +10,6 @@ Four tabs, each with a Simple and an Advanced mode:
 
 One HTML file that works fully offline (plus `privacy.html`, the privacy policy linked from the footer). When online, it can show an ad at the bottom of the page (off until an AdSense ID is set in the `ADS` config).
 
-Live: https://itrevino559.github.io/interval-lab/
+Live: https://tjtonestudio.github.io/interval-lab/ (part of [TJ Tone Studio](https://tjtonestudio.github.io/))
 
 Made by Ivan · © 2026
