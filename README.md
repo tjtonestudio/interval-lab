@@ -8,7 +8,7 @@ Four tabs, each with a Simple and an Advanced mode:
 - **Intervals**: hear and see intervals as number ratios.
 - **Temperament**: compare just intonation with equal temperament.
 
-One HTML file that works fully offline (plus `privacy.html`, the privacy policy linked from the footer). When online, it can show an ad at the bottom of the page (off until an AdSense ID is set in the `ADS` config).
+One HTML file that works fully offline (plus `privacy.html`, the privacy policy linked from the footer). When online, it can show an ad at the bottom of the page (set in the `ADS` config at the top of the script).
 
 Live: https://tjtonestudio.github.io/interval-lab/ (part of [TJ Tone Studio](https://tjtonestudio.github.io/))
 

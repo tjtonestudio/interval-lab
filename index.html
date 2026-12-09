@@ -552,7 +552,7 @@ footer a { color: inherit; font-weight: 700; text-underline-offset: 3px }
      client: your publisher ID, like 'ca-pub-1234567890123456'
      slot:   the ad unit ID for the bottom ad, like '1234567890'
    While client is empty, nothing loads from the internet at all. */
-const ADS = { client: '', slots: { adBottom: '' } };
+const ADS = { client: 'ca-pub-3997256464112925', slots: { adBottom: '6102435843' } };
 (function ads() {
   if (!/^ca-pub-\d{10,20}$/.test(ADS.client)) return;   // not set up yet: stay fully offline
   let tried = false;
